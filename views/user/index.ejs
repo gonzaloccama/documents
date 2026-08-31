@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User List</title>
+</head>
+<body>
+<h1>User List</h1>
+<ul>
+    <% users.forEach(user => { %>
+        <li><%= user.username %></li>
+    <% }); %>
+</ul>
+<% users %>
+</body>
+</html>
